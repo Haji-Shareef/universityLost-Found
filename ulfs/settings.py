@@ -4,7 +4,7 @@ from azure.storage.blob import BlobServiceClient, ContainerClient
 
 
 AZURE_ACCOUNT_NAME = 'ulfs202312'
-AZURE_ACCOUNT_KEY = '5nCSuG4B8feCPpLQh/CrABtUn+Gc1KS0KPD8FGcsf8fimkHhFsaFQNX2OXzMWbPqumwgJ1d5KUUT+AStPkWMww=='
+AZURE_ACCOUNT_KEY = 'dLeqjRgdpuFn6ui7RKP4p3qS5qTxR+hVUkr/5hpU1rQnJve9IEuz76aW4rH+EOBm1JP+8URJTT+n+AStoUApwA=='
 AZURE_CONTAINER = 'static'  # The container where files will be stored
 
 DEFAULT_FILE_STORAGE = 'storages.backends.azure_storage.AzureStorage'
